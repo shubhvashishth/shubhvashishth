@@ -1,70 +1,33 @@
-[![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)](https://www.youtube.com/watch?v=SDkAGkd4NLc) 
+<a href="https://shubhvashishth.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Shubham Vashishth, AI engineer in Stuttgart. The name Shubham built from blocks, with small robots carrying more blocks past it."></picture></a>
 
-<br>
-<br>
+### Hi, I'm Shubham
 
-<h1 align="center">नमस्ते (Namaste)🙏🏻 I am Shubham Vashishth 👋</h1>
-<h3 align="center">A seasoned Data Scientist with ~2 years of industry expertise.</h3>
+I'm an AI engineer in Stuttgart, working across computer vision, language models, planning and brain signals. I work part-time on machine learning at CARIAD, the Volkswagen Group's software company, while finishing a master's in computer science at the University of Stuttgart.
 
-- 🌱 I’m currently learning **LLM(Large Language Models) 💻👁️**
+<a href="https://shubhvashishth.github.io/"><img src="assets/key-website.svg" height="52" alt="Visit my website"></a>
+<a href="https://www.linkedin.com/in/shubhamvashishth/"><img src="assets/key-linkedin.svg" height="52" alt="LinkedIn"></a>
+<a href="https://shubhvashishth.github.io/assets/resume/SHUBHAM_CV.pdf"><img src="assets/key-cv.svg" height="52" alt="CV (PDF)"></a>
+<a href="mailto:shubhamvas07@gmail.com"><img src="assets/key-email.svg" height="52" alt="Email me"></a>
 
-- 💬 Would love to collabrate on open source projects.
+### What I've been building
 
-- 📫 How to reach me **shubhamvas07@gmail.com**
+Click an island to read the story or try the demo on my website.
 
-<br>
-<br>
+<a href="https://shubhvashishth.github.io/#paper-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents-dark.svg"><img src="assets/agents-light.svg" width="385" alt="AI agents that design a building: 11 agents negotiate one design"></picture></a>
+<a href="https://shubhvashishth.github.io/#work-lidar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/street-dark.svg"><img src="assets/street-light.svg" width="385" alt="3D scene segmentation: LiDAR perception at CARIAD"></picture></a>
+<a href="https://shubhvashishth.github.io/#work-voice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/jarvis-dark.svg"><img src="assets/jarvis-light.svg" width="385" alt="Jarvis voice assistant: Runs on a laptop with 8 GB of memory"></picture></a>
+<a href="https://shubhvashishth.github.io/#paper-mtex"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/language-dark.svg"><img src="assets/language-light.svg" width="385" alt="Inside language models: Which words does an answer rely on?"></picture></a>
+<a href="https://shubhvashishth.github.io/#work-gantt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/factory-dark.svg"><img src="assets/factory-light.svg" width="385" alt="Production planning: Scheduling pharmaceutical plants"></picture></a>
+<a href="https://shubhvashishth.github.io/#work-eeg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brain-dark.svg"><img src="assets/brain-light.svg" width="385" alt="Symmetry in the brain: EEG from 48 people in VR"></picture></a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/shubhamvashishth/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/shubhamvashishth/" height="30" width="40" /></a>
-<a href="https://instagram.com/shubh_vashishth" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shubh_vashishth" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/shubhamvas07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="shubhamvas07" height="30" width="40" /></a>
-</p>
+### What I work with
 
-<br>
-<br>
+| Area | Tools |
+|---|---|
+| Vision and perception | PyTorch, TensorFlow, OpenCV, Point Transformer V3, LiDAR point clouds |
+| Language and agents | LLMs, vision-language models, multi-agent systems, RAG, LangChain, knowledge graphs |
+| Planning | Linear optimisation, meta-heuristics, reinforcement learning |
+| Deployment and data | Docker, FastAPI, TensorRT, Databricks, AWS, Google Cloud |
+| Languages | Python, C++, SQL |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a><a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-</a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a>
-<a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a>
-<a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a>
-<a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a>
-<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a>
-<a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> 
-<a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a>
-
-
-<br>
-<br>
-
-### Things I love:
-- Python <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
-- Deep learning <img src="https://tenor.com/bA5Nn.gif" width="20"> 
-
-<br>
-<br>
- 
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=shubhvashishth&show_icons=true&locale=en&layout=compact" alt="shubhvashishth" /></p>
-
-<br>
-<br>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shubhvashishth&show_icons=true&locale=en" alt="shubhvashishth" /></p>
-
-<div align="center">
-<h3 align="center">Show some &nbsp;❤️&nbsp; by starring some of the repositories!</h3>
-
-
-
+Have an AI problem, in any field? [I'd like to hear about it.](mailto:shubhamvas07@gmail.com)
